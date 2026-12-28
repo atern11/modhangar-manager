@@ -1,0 +1,8 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Modhangar Manager",
+  "outputfilename": "ModhangarManager",
+  "frontend:install": "",
+  "frontend:build": "",
+  "info": { "companyName": "Modhangar", "productName": "Modhangar Manager", "productVersion": "1.0.0", "copyright": "© 2026 Imoel (Modhangar)", "comments": "Mod manager for DCS World" }
+}
